@@ -536,6 +536,34 @@
         .lightbox-footer {
             font-size: 1.28rem !important;
         }
+        /* Исправление прокрутки и размеров окна с видео на телефоне */
+        .video-modal-overlay {
+            overflow-y: auto !important;
+            align-items: flex-start !important;
+            padding: 16px 12px 32px !important;
+        }
+        .video-card {
+            margin: auto !important;
+        }
+        @media (max-width: 600px) {
+            .video-card {
+                padding: 18px 14px 20px !important;
+            }
+            .video-title {
+                font-size: 1.35rem !important;
+                margin-bottom: 10px !important;
+            }
+            .video-frame video {
+                height: 46vh !important;
+            }
+            .song-en {
+                font-size: 1.25rem !important;
+            }
+            .song-ru {
+                font-size: 1.12rem !important;
+            }
+        }
+
 </style>
 </head>
 <body>
